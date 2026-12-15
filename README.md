@@ -47,12 +47,14 @@ Each solution is stored in a separate file with the time complexity and space co
 ## Two Pointers
 |  |
 | ------- |
+| [0283-move-zeroes](https://github.com/AkshitMital/LeetCode/tree/master/0283-move-zeroes) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/AkshitMital/LeetCode/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 ## Array
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/AkshitMital/LeetCode/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/AkshitMital/LeetCode/tree/master/0217-contains-duplicate) |
+| [0283-move-zeroes](https://github.com/AkshitMital/LeetCode/tree/master/0283-move-zeroes) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/AkshitMital/LeetCode/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/AkshitMital/LeetCode/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/AkshitMital/LeetCode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
