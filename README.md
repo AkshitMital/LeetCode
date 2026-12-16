@@ -53,6 +53,7 @@ Each solution is stored in a separate file with the time complexity and space co
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/AkshitMital/LeetCode/tree/master/0001-two-sum) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/AkshitMital/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/AkshitMital/LeetCode/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/AkshitMital/LeetCode/tree/master/0283-move-zeroes) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/AkshitMital/LeetCode/tree/master/2091-removing-minimum-and-maximum-from-array) |
@@ -93,5 +94,6 @@ Each solution is stored in a separate file with the time complexity and space co
 |  |
 | ------- |
 | [0115-distinct-subsequences](https://github.com/AkshitMital/LeetCode/tree/master/0115-distinct-subsequences) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/AkshitMital/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0940-distinct-subsequences-ii](https://github.com/AkshitMital/LeetCode/tree/master/0940-distinct-subsequences-ii) |
 <!---LeetCode Topics End-->
