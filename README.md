@@ -55,6 +55,7 @@ Each solution is stored in a separate file with the time complexity and space co
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/AkshitMital/LeetCode/tree/master/0001-two-sum) |
+| [0053-maximum-subarray](https://github.com/AkshitMital/LeetCode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AkshitMital/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/AkshitMital/LeetCode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/AkshitMital/LeetCode/tree/master/0217-contains-duplicate) |
@@ -97,12 +98,14 @@ Each solution is stored in a separate file with the time complexity and space co
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/AkshitMital/LeetCode/tree/master/0053-maximum-subarray) |
 | [0115-distinct-subsequences](https://github.com/AkshitMital/LeetCode/tree/master/0115-distinct-subsequences) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AkshitMital/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0940-distinct-subsequences-ii](https://github.com/AkshitMital/LeetCode/tree/master/0940-distinct-subsequences-ii) |
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/AkshitMital/LeetCode/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/AkshitMital/LeetCode/tree/master/0169-majority-element) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
